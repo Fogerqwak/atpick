@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300"><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.a1,.a2,.a3,.a4{opacity:0;animation:rise .45s cubic-bezier(.2,.9,.2,1) forwards}
+.a1{animation-delay:.3s} .a2{animation-delay:.8s} .a3{animation-delay:1.3s} .a4{animation-delay:1.8s}
+.box{stroke-dasharray:800;stroke-dashoffset:800;animation:draw 1s .4s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}} @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.box{stroke-dashoffset:0}.a1,.a2,.a3,.a4{opacity:1}}</style>
+<rect width="1200" height="300" rx="16" fill="#0d1117"/>
+<text x="72" y="82" class="m" font-size="13" fill="#7d8590" letter-spacing="2">OPEN SOURCE / GNOME</text>
+<text x="70" y="136" class="s" font-size="52" fill="#f0f3f6" font-weight="700" letter-spacing="-1">atpick</text>
+<text x="72" y="178" class="s" font-size="19" fill="#9198a1" >Type @@ in any text field.</text>
+<text x="72" y="206" class="s" font-size="19" fill="#9198a1" >Pick one of your email addresses, press Enter.</text>
+<text x="72" y="252" class="m" font-size="13" fill="#7d8590" >python · ibus · no root</text>
+<g transform="translate(680 50)"><rect width="460" height="200" rx="12" fill="#161b22" stroke="#30363d"/>
+
+<rect x="24" y="24" width="412" height="40" rx="8" fill="#0d1117" stroke="#30363d"/>
+<text x="40" y="49" class="s" font-size="15" fill="#e6edf3" >Send the invoice to</text><g class="a1"><text x="178" y="49" class="s" font-size="15" fill="#4493f8" >@@</text></g>
+<g class="a2" transform="translate(178 72)"><rect width="230" height="108" rx="8" fill="#161b22" stroke="#30363d"/>
+<rect class="a3" x="6" y="40" width="218" height="28" rx="5" fill="#4493f8" fill-opacity=".18"/>
+<text x="16" y="27" class="m" font-size="13" fill="#e6edf3" >1  me@work.com</text><text x="16" y="59" class="m" font-size="13" fill="#f0f3f6" >2  me@home.org</text><text x="16" y="91" class="m" font-size="13" fill="#e6edf3" >3  billing@shop.io</text></g>
+<g class="a4"><text x="40" y="176" class="m" font-size="12" fill="#7d8590" >↑ ↓  Enter</text></g></g></svg>
